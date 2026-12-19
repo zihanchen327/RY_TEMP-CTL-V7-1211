@@ -1,0 +1,49 @@
+# Keil 编译产生的中间文件
+*.o
+*.obj
+*.d
+*.crf
+*.axf
+*.elf
+*.map
+*.lst
+*.lnp
+*.dep
+*.htm
+*.hex
+*.iex
+
+# Keil 个人配置
+*.uvguix*
+*.uvgui*
+*.uvopt
+*.uvoptx
+*.scvd
+JLinkLog.txt
+
+# Source Insight
+SourceInsight/
+
+# 编辑器及 AI 工具配置
+.vscode/
+.claude/
+.codex/
+.history/
+
+# 临时文件
+*.bak
+*.tmp
+*.log
+*.lock
+~$*
+*~
+
+# Windows 系统文件
+Thumbs.db
+Desktop.ini
+
+# 敏感配置
+.env
+.env.*
+*.pem
+*.key
